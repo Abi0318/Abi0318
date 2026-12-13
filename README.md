@@ -171,9 +171,11 @@ Cyber Physical Production
 
 # 📚 Academic Projects
 
-### 🤖 Vision Guided Pick & Place Robot
+### 🤖 [Vision Guided Pick & Place Robot](https://github.com/Abi0318/Vision-Based-pick-and-place-robot-arm)
 
 Real-time object detection using YOLOv8 integrated with a robotic arm.
+
+🔗 **[View project repository →](https://github.com/Abi0318/Vision-Based-pick-and-place-robot-arm)**
 
 ---
 
