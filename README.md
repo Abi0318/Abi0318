@@ -179,9 +179,11 @@ Real-time object detection using YOLOv8 integrated with a robotic arm.
 
 ---
 
-### 🎤 MEMS Microphone Simulation
+### 🎤 [MEMS Microphone Simulation](https://github.com/Abi0318/Abi0318/tree/main/projects/mems-microphone-simulation)
 
-Modelled and simulated MEMS microphone dynamics in MATLAB/Simulink.
+Modelled and simulated MEMS microphone dynamics in MATLAB/Simulink. Rebuilt in 2026 as a lumped-parameter MATLAB model: diaphragm mechanics, electrostatic softening and pull-in, frequency response, Brownian noise and SNR, and nonlinear distortion (ode45 + FFT).
+
+💻 **[View MATLAB code and results →](https://github.com/Abi0318/Abi0318/tree/main/projects/mems-microphone-simulation)**
 
 ---
 
