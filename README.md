@@ -218,7 +218,7 @@ Designed, simulated and fabricated a VAWT using
 
 ### 🏭 [Industrial Attachment – Panchakanya Steels](https://github.com/Abi0318/Abi0318/blob/main/projects/industrial-attachment-panchakanya/Industrial-Attachment-Report-Panchakanya-Steels.pdf)
 
-15-day industrial attachment at Panchakanya Group's steel plant (Kotihawa, Rupandehi, Nepal), covering the TMT bar production line: billet reheating, roughing and continuous rolling stands, Thermex quenching, self-tempering, quality testing to NS 191 (Fe-500D) and shearing.
+Industrial attachment at Panchakanya Group's steel plant (Kotihawa, Rupandehi, Nepal), covering the TMT bar production line: billet reheating, roughing and continuous rolling stands, Thermex quenching, self-tempering, quality testing to NS 191 (Fe-500D) and shearing.
 
 📄 **[Read the industrial attachment report (PDF) →](https://github.com/Abi0318/Abi0318/blob/main/projects/industrial-attachment-panchakanya/Industrial-Attachment-Report-Panchakanya-Steels.pdf)**
 ---
