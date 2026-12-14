@@ -211,6 +211,14 @@ Designed, simulated and fabricated a VAWT using
 
 📄 **[Read the final year project report (PDF) →](https://github.com/Abi0318/Abi0318/blob/main/projects/vawt-final-year-project/A-FINAL-YEAR-PROJECT-REPORT-ON-DESIGN-ANALYSIS-AND-FABRICATION-OF-SAVONIUS-TYPE-VERTICAL-AXIS-WIND-TURBINE.pdf)**
 
+
+---
+
+### 🏭 [Industrial Attachment – Panchakanya Steels](https://github.com/Abi0318/Abi0318/blob/main/projects/industrial-attachment-panchakanya/Industrial-Attachment-Report-Panchakanya-Steels.pdf)
+
+15-day industrial attachment at Panchakanya Group's steel plant (Kotihawa, Rupandehi, Nepal), covering the TMT bar production line: billet reheating, roughing and continuous rolling stands, Thermex quenching, self-tempering, quality testing to NS 191 (Fe-500D) and shearing.
+
+📄 **[Read the industrial attachment report (PDF) →](https://github.com/Abi0318/Abi0318/blob/main/projects/industrial-attachment-panchakanya/Industrial-Attachment-Report-Panchakanya-Steels.pdf)**
 ---
 
 # 📖 Research Interests
