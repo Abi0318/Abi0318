@@ -189,21 +189,27 @@ Modelled and simulated MEMS microphone dynamics in MATLAB/Simulink.
 
 Designed and developed an immersive VR pedestrian simulator for Meta Quest 3.
 
+🎬 **[Watch the gameplay video →](https://studthdegde-my.sharepoint.com/personal/arun_periyakaruppan_stud_th-deg_de/_layouts/15/stream.aspx?id=%2Fpersonal%2Farun%5Fperiyakaruppan%5Fstud%5Fth%2Ddeg%5Fde%2FDocuments%2FCVAR%5Fpaper%5F%5B22400861%5D%5F%5B22400489%5D%5F%5B22408951%5D%5F%5B22408788%5D%5F%5B22400926%5D%5F%5B22403002%5D%5F%5B22304595%5D%2EMP4&ga=1&share=cQotM3CFgP5CQZAO48f9dTwSEgUDns96EEsZTZuorTFrShN2tQ&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E0a76d97f%2D70bb%2D4e56%2Da3ad%2Dad5c6eb04c47)**
+
 ---
 
-### 🏭 Additive Manufacturing
+### 🏭 [Additive Manufacturing](https://github.com/Abi0318/Abi0318/tree/main/projects/additive-manufacturing-icesl)
 
 Developed a collapsible-core parametric model using Lua scripting in IceSL.
 
+💻 **[View Lua source code →](https://github.com/Abi0318/Abi0318/tree/main/projects/additive-manufacturing-icesl)**
+
 ---
 
-### 🌪️ Vertical Axis Wind Turbine
+### 🌪️ [Vertical Axis Wind Turbine](https://github.com/Abi0318/Abi0318/blob/main/projects/vawt-final-year-project/A-FINAL-YEAR-PROJECT-REPORT-ON-DESIGN-ANALYSIS-AND-FABRICATION-OF-SAVONIUS-TYPE-VERTICAL-AXIS-WIND-TURBINE.pdf)
 
 Designed, simulated and fabricated a VAWT using
 
 - SolidWorks
 - ANSYS CFX
 - FDM Printing
+
+📄 **[Read the final year project report (PDF) →](https://github.com/Abi0318/Abi0318/blob/main/projects/vawt-final-year-project/A-FINAL-YEAR-PROJECT-REPORT-ON-DESIGN-ANALYSIS-AND-FABRICATION-OF-SAVONIUS-TYPE-VERTICAL-AXIS-WIND-TURBINE.pdf)**
 
 ---
 
