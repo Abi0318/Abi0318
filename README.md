@@ -263,48 +263,6 @@ Industrial attachment at Panchakanya Group's steel plant (Kotihawa, Rupandehi, N
 
 ---
 
-# 📈 GitHub Statistics
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Abi0318&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Abi0318&theme=tokyonight"/>
-
-</p>
-
----
-
-# 💻 Most Used Languages
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abi0318&layout=compact&theme=tokyonight"/>
-
-</p>
-
----
-
-# 🏆 GitHub Trophy
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Abi0318&theme=tokyonight&margin-w=15"/>
-
-</p>
-
----
-
-# 📊 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Abi0318&theme=tokyo-night"/>
-
-</p>
-
----
-
 # 📫 Connect with Me
 
 📧 **abinash.adhikari811@gmail.com**
@@ -312,9 +270,3 @@ Industrial attachment at Panchakanya Group's steel plant (Kotihawa, Rupandehi, N
 💼 LinkedIn
 
 https://www.linkedin.com/in/abinash-adhikari-jl0702
-
----
-
-> "Engineering is where creativity meets precision."
-
-⭐ If you like my work, consider giving my repositories a star!
